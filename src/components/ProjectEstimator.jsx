@@ -78,7 +78,7 @@ export default function ProjectEstimator() {
     });
     const subject = encodeURIComponent(`Project Inquiry: ${getDisciplineName()} — ${getScaleLabel()}`);
     const body = generateInquiryText();
-    window.location.href = `mailto:avanisp@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:avanisp09@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -283,7 +283,7 @@ export default function ProjectEstimator() {
                   className="w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-2xl font-bold text-xs bg-zinc-100 dark:bg-zinc-900/90 hover:bg-zinc-200 dark:hover:bg-zinc-800 text-zinc-900 dark:text-zinc-200 border border-zinc-200 dark:border-white/10 hover:border-amber-500/40 transition-all duration-300 cursor-pointer shadow-sm"
                 >
                   <Mail className="w-4 h-4 text-amber-600 dark:text-amber-400" />
-                  <span>Email Brief (avanisp@gmail.com)</span>
+                  <span>Email Brief (avanisp09@gmail.com)</span>
                 </button>
               </div>
 

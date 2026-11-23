@@ -52,11 +52,11 @@ export default function StudioFooter() {
             </a>
 
             <a
-              href="mailto:avanisp@gmail.com"
+              href="mailto:avanisp09@gmail.com"
               className="flex items-center gap-3 px-5 py-3.5 rounded-full bg-amber-500/15 hover:bg-amber-500/25 text-amber-800 dark:text-amber-400 border border-amber-500/30 font-mono text-xs font-bold transition-all hover:scale-105 shadow-sm"
             >
               <Mail className="w-4 h-4" />
-              <span>avanisp@gmail.com</span>
+              <span>avanisp09@gmail.com</span>
             </a>
 
             <button
