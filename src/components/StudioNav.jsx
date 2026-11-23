@@ -109,16 +109,6 @@ export default function StudioNav({ onOpenShowreel, theme = 'light', toggleTheme
             <span className="hidden xl:inline text-[11px] font-semibold whitespace-nowrap">YouTube</span>
           </a>
 
-          {/* Showreel Button (Visible from sm and up) */}
-          <button
-            onClick={onOpenShowreel}
-            aria-label="Play 4K Showreel"
-            className="hidden sm:flex items-center gap-2 px-3 sm:px-4 py-1.5 md:py-2 rounded-full text-xs font-semibold bg-zinc-100 dark:bg-zinc-900/90 hover:bg-zinc-200 dark:hover:bg-zinc-800 text-amber-700 dark:text-amber-400 border border-amber-500/30 hover:border-amber-500/60 shadow-sm transition-all duration-300 group cursor-pointer whitespace-nowrap shrink-0"
-          >
-            <Play className="w-3.5 h-3.5 fill-amber-600 dark:fill-amber-400 group-hover:scale-110 transition-transform shrink-0" />
-            <span className="whitespace-nowrap">Play Showreel</span>
-          </button>
-
           {/* Start Project CTA (Visible from md and up) */}
           <a
             href="#estimator"
