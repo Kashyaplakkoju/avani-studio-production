@@ -56,12 +56,12 @@ export default function StudioNav({ onOpenShowreel, theme = 'light', toggleTheme
         </a>
 
         {/* Center Desktop Links */}
-        <div className="hidden lg:flex items-center gap-1 xl:gap-2 shrink-0 whitespace-nowrap">
+        <div className="hidden lg:flex items-center gap-0.5 xl:gap-1 shrink-0 whitespace-nowrap">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="px-3 xl:px-3.5 py-1.5 text-xs xl:text-sm font-medium text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/5 rounded-full transition-all duration-200 whitespace-nowrap shrink-0"
+              className="px-2.5 xl:px-3 py-1.5 text-xs font-medium text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/5 rounded-full transition-all duration-200 whitespace-nowrap shrink-0"
             >
               {link.name}
             </a>
@@ -69,9 +69,9 @@ export default function StudioNav({ onOpenShowreel, theme = 'light', toggleTheme
         </div>
 
         {/* Right Action Cluster */}
-        <div className="flex items-center gap-2 sm:gap-3 shrink-0 whitespace-nowrap">
-          {/* Multi-city status badge (hidden on small screens) */}
-          <div className="hidden xl:flex items-center gap-2 px-3 py-1 bg-zinc-100 dark:bg-white/5 border border-zinc-200 dark:border-white/5 rounded-full text-[11px] text-zinc-600 dark:text-zinc-300 font-mono whitespace-nowrap shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0 whitespace-nowrap">
+          {/* Multi-city status badge: only on ultra-wide 2xl screens (>=1536px) so it never crowds 1080p/laptop screens */}
+          <div className="hidden 2xl:flex items-center gap-2 px-3 py-1 bg-zinc-100 dark:bg-white/5 border border-zinc-200 dark:border-white/5 rounded-full text-[11px] text-zinc-600 dark:text-zinc-300 font-mono whitespace-nowrap shrink-0">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
             <span className="whitespace-nowrap">MUMBAI &bull; VIZAG &bull; DHANBAD</span>
           </div>
@@ -79,19 +79,19 @@ export default function StudioNav({ onOpenShowreel, theme = 'light', toggleTheme
           {/* Theme Toggle (Light / Dark) */}
           <button
             onClick={toggleTheme}
-            className="p-2 sm:px-3 sm:py-1.5 rounded-full text-xs font-mono flex items-center gap-1.5 bg-zinc-100 dark:bg-white/5 hover:bg-zinc-200 dark:hover:bg-white/10 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-white/10 transition-all duration-300 cursor-pointer whitespace-nowrap shrink-0"
+            className="p-2 sm:px-2.5 sm:py-1.5 rounded-full text-xs font-mono flex items-center gap-1.5 bg-zinc-100 dark:bg-white/5 hover:bg-zinc-200 dark:hover:bg-white/10 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-white/10 transition-all duration-300 cursor-pointer whitespace-nowrap shrink-0"
             title={`Switch to ${theme === 'dark' ? 'Light' : 'Dark'} Mode`}
             aria-label="Toggle color theme"
           >
             {theme === 'dark' ? (
               <>
-                <Sun className="w-4 h-4 text-amber-400 shrink-0" />
-                <span className="hidden sm:inline text-[11px] whitespace-nowrap">Light</span>
+                <Sun className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                <span className="hidden md:inline text-[11px] whitespace-nowrap">Light</span>
               </>
             ) : (
               <>
-                <Moon className="w-4 h-4 text-zinc-700 shrink-0" />
-                <span className="hidden sm:inline text-[11px] whitespace-nowrap">Dark</span>
+                <Moon className="w-3.5 h-3.5 text-zinc-700 shrink-0" />
+                <span className="hidden md:inline text-[11px] whitespace-nowrap">Dark</span>
               </>
             )}
           </button>
@@ -101,18 +101,18 @@ export default function StudioNav({ onOpenShowreel, theme = 'light', toggleTheme
             href="https://www.youtube.com/@AvaniStudioProduction"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-2 sm:px-3 sm:py-1.5 rounded-full text-xs font-mono flex items-center gap-1.5 bg-red-600/10 hover:bg-red-600/20 text-red-600 dark:text-red-400 border border-red-500/20 transition-all duration-300 cursor-pointer whitespace-nowrap shrink-0"
+            className="p-2 sm:px-2.5 sm:py-1.5 rounded-full text-xs font-mono flex items-center gap-1.5 bg-red-600/10 hover:bg-red-600/20 text-red-600 dark:text-red-400 border border-red-500/20 transition-all duration-300 cursor-pointer whitespace-nowrap shrink-0"
             title="Official YouTube Channel @AvaniStudioProduction"
             aria-label="Official YouTube Channel"
           >
-            <YouTubeIcon className="w-4 h-4 fill-current shrink-0" />
-            <span className="hidden xl:inline text-[11px] font-semibold whitespace-nowrap">YouTube</span>
+            <YouTubeIcon className="w-3.5 h-3.5 fill-current shrink-0" />
+            <span className="hidden md:inline text-[11px] font-semibold whitespace-nowrap">YouTube</span>
           </a>
 
           {/* Start Project CTA (Visible from md and up) */}
           <a
             href="#estimator"
-            className="hidden md:flex items-center gap-1.5 px-4 md:px-5 py-1.5 md:py-2 rounded-full text-xs font-bold bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:from-amber-400 hover:to-orange-500 text-black shadow-md shadow-orange-500/20 transition-all duration-300 hover:scale-[1.02] cursor-pointer whitespace-nowrap shrink-0"
+            className="hidden md:flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 rounded-full text-xs font-bold bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:from-amber-400 hover:to-orange-500 text-black shadow-md shadow-orange-500/20 transition-all duration-300 hover:scale-[1.02] cursor-pointer whitespace-nowrap shrink-0"
           >
             <span className="whitespace-nowrap">Start Project</span>
             <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
